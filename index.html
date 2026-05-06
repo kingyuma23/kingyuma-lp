@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>kingyuma | 佐久→東京 新幹線通勤のリアル</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #ffffff;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0d2659 0%, #143d7a 100%);
+      color: #fff;
+      text-align: center;
+      padding: 100px 24px 72px;
+    }
+    .hero-emoji { font-size: 64px; margin-bottom: 20px; }
+    .hero-title {
+      font-size: clamp(28px, 6vw, 48px);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 12px;
+    }
+    .hero-sub {
+      font-size: clamp(16px, 3vw, 20px);
+      opacity: 0.85;
+      margin-bottom: 20px;
+    }
+    .hero-divider {
+      width: 56px;
+      height: 3px;
+      background: #d9a832;
+      margin: 0 auto 20px;
+      border-radius: 2px;
+    }
+    .hero-name {
+      font-size: 15px;
+      opacity: 0.6;
+    }
+
+    /* Sections */
+    .section {
+      padding: 56px 24px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .section--gray {
+      background: #f5f5f5;
+      max-width: 100%;
+    }
+    .section--gray .section-inner {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .section-header { margin-bottom: 28px; }
+    .section-header h2 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .section-header-bar {
+      width: 40px;
+      height: 3px;
+      background: #0d2659;
+      border-radius: 2px;
+    }
+
+    /* About */
+    .about-text {
+      font-size: 16px;
+      line-height: 1.8;
+      margin-bottom: 24px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f0f0;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 400;
+      color: #555;
+    }
+
+    /* Topics */
+    .topics { display: flex; flex-direction: column; gap: 14px; }
+    .topic-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .topic-icon {
+      font-size: 26px;
+      width: 44px;
+      height: 44px;
+      background: #f0f0f0;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .topic-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .topic-desc {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    /* CTA */
+    .cta {
+      text-align: center;
+      padding: 72px 24px;
+    }
+    .cta h2 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .cta-sub {
+      font-size: 15px;
+      color: #666;
+      margin-bottom: 32px;
+    }
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #0d2659;
+      color: #fff;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      padding: 16px 40px;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .cta-btn:hover { opacity: 0.85; }
+    .cta-btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* Footer */
+    footer {
+      background: #f5f5f5;
+      text-align: center;
+      padding: 28px 24px;
+    }
+    footer p { font-size: 14px; color: #888; line-height: 1.8; }
+    footer .copy { font-size: 12px; color: #aaa; }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-emoji">🚄</div>
+    <h1 class="hero-title">佐久 → 東京</h1>
+    <p class="hero-sub">新幹線通勤のリアル</p>
+    <div class="hero-divider"></div>
+    <p class="hero-name">kingyuma</p>
+  </section>
+
+  <!-- About -->
+  <div class="section">
+    <div class="section-header">
+      <h2>このnoteについて</h2>
+      <div class="section-header-bar"></div>
+    </div>
+    <p class="about-text">
+      2026年4月から長野県佐久市より東京通勤になったサラリーマンです。<br>
+      移住先としても人気な佐久市から東京までの新幹線通勤のリアルをお届けします。
+    </p>
+    <div class="badges">
+      <span class="badge">🏔️ 長野県佐久市</span>
+      <span class="badge">🚄 北陸新幹線</span>
+      <span class="badge">🏙️ 東京勤務</span>
+    </div>
+  </div>
+
+  <!-- Topics -->
+  <div class="section--gray">
+    <div class="section-inner section">
+      <div class="section-header">
+        <h2>書いていること</h2>
+        <div class="section-header-bar"></div>
+      </div>
+      <div class="topics">
+        <div class="topic-card">
+          <div class="topic-icon">🚄</div>
+          <div>
+            <p class="topic-title">通勤時間のリアル</p>
+            <p class="topic-desc">片道約80分の新幹線通勤。時間の使い方から疲労感まで、実体験をそのままお届け。</p>
+          </div>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🏘️</div>
+          <div>
+            <p class="topic-title">佐久市での暮らし</p>
+            <p class="topic-desc">東京から移住して気づいたこと。自然・コスト・子育て環境など移住生活の本音。</p>
+          </div>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">💺</div>
+          <div>
+            <p class="topic-title">車窓と日常</p>
+            <p class="topic-desc">毎日変わる車窓の景色。山と都市を行き来する日々の記録と気づき。</p>
+          </div>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">💰</div>
+          <div>
+            <p class="topic-title">通勤コストの現実</p>
+            <p class="topic-desc">新幹線定期代・生活費・移住のトータルコストをリアルに公開。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta">
+    <h2>記事を読む</h2>
+    <p class="cta-sub">新幹線通勤のリアルを、一緒に体験しませんか。</p>
+    <a href="https://note.com/kingyuma" target="_blank" rel="noopener" class="cta-btn">
+      noteで読む
+      <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>kingyuma on note</p>
+    <p class="copy">© 2026 kingyuma</p>
+  </footer>
+
+</body>
+</html>
